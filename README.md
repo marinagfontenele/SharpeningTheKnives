@@ -2,7 +2,7 @@
 
 Um aplicativo de organização pessoal desenvolvido para facilitar o gerenciamento de tarefas e projetos, permitindo que o usuário organize suas atividades de maneira prática e intuitiva.
 
-## ✨ Funcionalidades
+## Funcionalidades
 
 - **Tarefas:** crie e gerencie tarefas do dia a dia.
 - **Blocos de projetos:** organize atividades em diferentes projetos.
@@ -11,13 +11,13 @@ Um aplicativo de organização pessoal desenvolvido para facilitar o gerenciamen
 - **Organização integrada:** visualize tarefas de projetos também na lista geral de tarefas.
 - **Acompanhamento:** marque atividades como concluídas e acompanhe seu progresso.
 
-## 🛠️ Tecnologias
+## Tecnologias
 
 - Swift
 - UIKit
 - SwiftData
 - Xcode
 
-## 🎯 Objetivo
+## Objetivo
 
 Facilitar a organização da rotina por meio de uma ferramenta que centraliza tarefas e projetos, tornando o planejamento e o acompanhamento das atividades mais simples e eficientes.
